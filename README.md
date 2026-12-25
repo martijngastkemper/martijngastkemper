@@ -1,6 +1,6 @@
 # Martijn Gastkemper
 
-![Teal hills and a lake at sunrise](header.svg)
+![Marburg Castle above the rooftops of the old town](header.svg)
 
 I'm a Dutch software engineer based in Marburg, Germany, and the founder of
 [Ma2 Solutions](https://github.com/ma2solutions). Mathijs and I help small
