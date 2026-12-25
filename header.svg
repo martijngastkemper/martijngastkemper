@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="210" viewBox="0 0 1200 210">
+  <title>Sunrise over forested hills and open water</title>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#99f6e4"/>
+      <stop offset="1" stop-color="#f0fdfa"/>
+    </linearGradient>
+    <linearGradient id="lake" x2="0" y2="1">
+      <stop stop-color="#5eead4"/>
+      <stop offset="1" stop-color="#0f766e"/>
+    </linearGradient>
+    <path id="pine" d="M0 0l-6 15h3l-6 12h4l-7 13h24L5 27h4L3 15h3Z"/>
+    <g id="grove" fill="#0f172a">
+      <use href="#pine" transform="translate(0 13) scale(.8)"/>
+      <use href="#pine" transform="translate(17 0) scale(1.2)"/>
+      <use href="#pine" transform="translate(34 18) scale(.7)"/>
+    </g>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h1200v155H0z"/>
+  <circle cx="795" cy="92" r="52" fill="#fff9db"/>
+  <path fill="#79cfc4" d="M0 86Q140 1 270 70T515 74Q600 40 698 91T943 66Q1040 17 1200 62V150H0Z"/>
+  <path fill="#35a79c" d="M0 93Q87 98 226 66T483 99T691 115Q798 90 881 107T1080 74L1200 37V150H0Z"/>
+  <path fill="#0f766e" d="M0 32Q97 9 250 88T592 126L779 146H0ZM1200 63Q1133 49 1030 105T820 146H1200Z"/>
+  <path fill="url(#lake)" d="M0 145h1200v65H0z"/>
+  <path fill="#ccfbf1" d="M684 146h210l-118 5 64 4-118 4 77-6zM763 163h107l-64 4zM687 175h100l-68 3zM777 183h66l-50 2z"/>
+  <path stroke="#99f6e4" stroke-width="2" stroke-linecap="round" d="M323 177h103m58-16h124m-50 32h81m277-37h45m-26 26h152M145 195h186"/>
+  <path fill="#134e4a" d="M0 71Q82 55 189 108T483 154H0ZM1200 93Q1143 90 1082 119T898 152H1200Z"/>
+  <path fill="#0f172a" d="M0 96Q52 83 145 127T357 169Q109 171 0 202ZM1200 111Q1158 105 1110 135T985 166L1200 183Z"/>
+  <use href="#grove" transform="translate(6 16) scale(2)"/>
+  <use href="#grove" transform="translate(84 57) scale(1.5)"/>
+  <use href="#grove" transform="translate(144 90) scale(1.1)"/>
+  <use href="#grove" transform="translate(195 118) scale(.8)"/>
+  <use href="#grove" transform="translate(1090 110) scale(.9)"/>
+  <use href="#grove" transform="translate(1126 78) scale(1.2)"/>
+  <use href="#grove" transform="translate(1165 43) scale(1.7)"/>
+  <path fill="none" stroke="#134e4a" stroke-width="2.5" stroke-linecap="round" d="M602 35q8 0 12 6 4-6 12-6m17 16q5 0 9 4 3-4 9-4m-97 0q6 0 9 4 4-4 9-4"/>
+</svg>
